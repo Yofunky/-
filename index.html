@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>日本留学準備ノート</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f3f4f6;
+      color: #111827;
+    }
+    header {
+      background: #111827;
+      color: #f9fafb;
+      padding: 1.5rem 1.5rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    header p {
+      margin: 0.4rem 0 0;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 0 1rem 2rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (min-width: 800px) {
+      .grid-2 {
+        grid-template-columns: 2fr 1.5fr;
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 0.75rem;
+      padding: 1rem 1.2rem;
+      box-shadow: 0 8px 16px rgba(15, 23, 42, 0.08);
+    }
+    .card h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.1rem;
+    }
+    .tag {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      background: #e5e7eb;
+      margin-right: 0.25rem;
+      margin-top: 0.25rem;
+    }
+    ul {
+      padding-left: 1.1rem;
+      margin: 0.4rem 0;
+    }
+    li {
+      margin: 0.2rem 0;
+      font-size: 0.9rem;
+    }
+    .small {
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+    .section-title {
+      margin: 1.5rem 0 0.6rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #374151;
+    }
+    .highlight {
+      color: #2563eb;
+      font-weight: 600;
+    }
+    .todo-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.4rem;
+      font-size: 0.9rem;
+    }
+    .todo-item input {
+      margin-top: 0.2rem;
+    }
+    textarea {
+      width: 100%;
+      min-height: 120px;
+      border-radius: 0.5rem;
+      border: 1px solid #d1d5db;
+      padding: 0.6rem 0.7rem;
+      font-family: inherit;
+      font-size: 0.9rem;
+      resize: vertical;
+      box-sizing: border-box;
+    }
+    textarea:focus {
+      outline: none;
+      border-color: #2563eb;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+    }
+    .pill {
+      font-size: 0.8rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid #9ca3af;
+      display: inline-block;
+      margin-right: 0.3rem;
+      margin-bottom: 0.3rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: #9ca3af;
+      padding-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>日本留学準備ノート</h1>
+    <p>2026年7月、東京へ。自分の人生を、自分でつくるために。</p>
+  </header>
+
+  <main>
+    <!-- 第一行：总览 + 时间线 -->
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>留学のゴール</h2>
+        <p class="small">あなた自身のための、新しいスタート。</p>
+        <ul>
+          <li>渡航予定：<span class="highlight">2026年7月頃</span></li>
+          <li>入学予定：杉並区 Tokyo Noah 語学学校（予定）</li>
+          <li>目標：N3 → N2 → 専門学校 or 日本就職</li>
+          <li>キーワード：  
+            <span class="tag">自由</span>
+            <span class="tag">音楽</span>
+            <span class="tag">再出発</span>
+            <span class="tag">クリエイティブ</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>タイムライン（リアル）</h2>
+        <ul>
+          <li>2024〜2025：日語強化（N3→N2）</li>
+          <li>2025後半：語学学校決定・資料準備開始</li>
+          <li>2026前半：COE・ビザ・住まい準備</li>
+          <li>2026年7月：渡航・生活スタート</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 日语学习 + 资金 -->
+    <h3 class="section-title">学習 & お金の計画</h3>
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>日本語学習（現在）</h2>
+        <div class="small">N3〜N2の間。文法・単語を強化中。</div>
+        <ul>
+          <li>当前等级：N3〜N2 之间</li>
+          <li>每周目标：<span class="highlight">每天 2 小时以上日语输入</span></li>
+          <li>目前使用教材 / 方式：</li>
+          <ul>
+            <li>文法：N2 文法书、语法解析</li>
+            <li>单词：N2/Tango、语境联想记忆</li>
+            <li>听力：JLPT、YouTube、日常会话</li>
+            <li>口语：AI对话训练、Shadowing</li>
+          </ul>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>資金計画</h2>
+        <ul>
+          <li>学费（1年）：约 81 万日元</li>
+          <li>东京房租：月 6〜7 万日元（杉并区）</li>
+          <li>生活费：月 6〜8 万日元</li>
+          <li>月总计：12〜15 万日元</li>
+          <li>全年总计：约 200 万日元（含生活）</li>
+        </ul>
+        <p class="small">
+          目标：在出发前至少准备 20〜25 万人民币等值资金。
+        </p>
+      </div>
+    </section>
+
+    <!-- 手续清单 + To-do -->
+    <h3 class="section-title">手続き & To-Do リスト</h3>
+    <section class="grid grid-2">
+      <div class="card">
+        <h2>手続きチェックリスト</h2>
+        <ul>
+          <li>护照有效期确认（至少 1 年以上）</li>
+          <li>确定东京语言学校（Tokyo Noah 等）</li>
+          <li>准备资料：毕业证、成绩单、照片</li>
+          <li>准备 COE（在留资格认定证明）材料</li>
+          <li>准备资金证明（流水、存款）</li>
+          <li>了解宿舍 / 租房方式</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>To-Do（最近 1〜2 个月）</h2>
+        <div class="todo-item">
+          <input type="checkbox" />
+          <span>锁定 3 所可能申请的语言学校（含 Tokyo Noah）</span>
+        </div>
+        <div class="todo-item">
+          <input type="checkbox" />
+          <span>完成 N2 文法第一轮复习</span>
+        </div>
+        <div class="todo-item">
+          <input type="checkbox" />
+          <span>研究东京房租平均价 & 生活预算</span>
+        </div>
+        <div class="todo-item">
+          <input type="checkbox" />
+          <span>与家人沟通整体计划（时间、预算、目标）</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 心情 & 想法 -->
+    <h3 class="section-title">気持ち・考えをメモする場所</h3>
+    <section class="card">
+      <h2>今の正直な気持ち</h2>
+      <textarea>
+最近ずっと思っていること：
+「今の人生を変えたい」「もっと自由に、もっと純粋に生きたい」。
+
+日本では、
+静かな環境で、音楽を作り、日本語を学び、
+誰にも邪魔されない時間を過ごしたい。
+
+不安はある。でも、それよりも「やってみたい」気持ちが強い。
+自分の人生を、自分の手に取り戻すための一歩。
+      </textarea>
+    </section>
+
+    <!-- 标签 / 关键词 -->
+    <h3 class="section-title">キーワード・タグ</h3>
+    <section class="card">
+      <span class="pill">#日本留学</span>
+      <span class="pill">#TokyoNoah</span>
+      <span class="pill">#2026渡航</span>
+      <span class="pill">#JLPTN2</span>
+      <span class="pill">#東京生活</span>
+      <span class="pill">#音楽人</span>
+      <span class="pill">#自由</span>
+    </section>
+
+    <footer>
+      Made with AI ＆ 自分の覚悟。 1歩ずつ進めば、必ず日本に近づく。
+    </footer>
+  </main>
+</body>
+</html>
